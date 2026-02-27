@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tienda Deportiva</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<!-- Barra superior -->
+<div class="top-bar">
+    🚚 Envío gratis a todo Colombia | 📧 tienda@gmail.com
+</div>
+
+<!-- Header -->
+<header>
+    <h1>Tienda Deportiva👟👚🩲👖</h1>
+    <div class="carrito">
+        🛒 <span id="contador">0</span> | $<span id="total">0</span>
+    </div>
+</header>
+
+<!-- Menú -->
+<nav>
+    <ul>
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#">Hombre</a></li>
+        <li><a href="#">Mujer</a></li>
+        <li><a href="#">Ofertas</a></li>
+        <li><a href="#">Contacto</a></li>
+    </ul>
+</nav>
+
+<!-- Banner -->
+<section class="banner">
+    <h2>🔥 Hasta 50% de descuento 🔥</h2>
+    <p>En Ropa Deportiva Para Todo Colombia</p>
+</section>
+
+<!-- Productos -->
+<section class="productos">
+    <h2>Productos Destacados</h2>
+                👇
+    <div class="grid">
+
+        <div class="card">
+            <img src="img/zapatillas.webp">
+            <h3>Zapatillas Pro</h3>
+            <p>$220.000</p>
+            <button onclick="agregarCarrito(220000)">Agregar</button>
+        </div>
+
+        <div class="card">
+            <img src="img/zapatillas2.avif">
+            <h3>Zapatillas Urban</h3>
+            <p>$180.000</p>
+            <button onclick="agregarCarrito(180000)">Agregar</button>
+        </div>
+
+        <div class="card">
+            <img src="img/camisa.png.jpg">
+            <h3>Camiseta Gym</h3>
+            <p>$70.000</p>
+            <button onclick="agregarCarrito(70000)">Agregar</button>
+        </div>
+
+        <div class="card">
+            <img src="img/balon.webp">
+            <h3>Balón Pro</h3>
+            <p>$90.000</p>
+            <button onclick="agregarCarrito(90000)">Agregar</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- Info -->
+<section class="info">
+    <h2>¿Por qué elegirnos?</h2>
+    <p>✔ Envío gratis</p>
+    <p>✔ Pago contra entrega</p>
+    <p>✔ Productos originales</p>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>📍 Colombia | 📞 300 000 0000</p>
+    <p>© 2026 Tienda Deportiva - Sebastian Quiñones</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
